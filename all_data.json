@@ -56785,7 +56785,7 @@
   },
   {
     "asn": 269197,
-    "organization": "ROGÃRIO CARLOS SCHIMIDT - ME",
+    "organization": "DATA SYSTEM - LTDA",
     "document": "05.208.516/0001-40",
     "ip_blocks": [
       "45.181.196.0/22",
@@ -83629,9 +83629,7 @@
     "asn": 274838,
     "organization": "GCN SOLUÃÃES DE TECNOLOGIA E CLOUD HOSTING",
     "document": "58.811.182/0001-60",
-    "ip_blocks": [
-      "2804:9460::/32"
-    ]
+    "ip_blocks": []
   },
   {
     "asn": 274839,
@@ -83986,6 +83984,22 @@
     "document": "33.055.950/0001-72",
     "ip_blocks": [
       "2804:9b54::/32"
+    ]
+  },
+  {
+    "asn": 275332,
+    "organization": "WD CLOUD DATA CENTER LTDA",
+    "document": "50.099.665/0001-72",
+    "ip_blocks": [
+      "2804:9b58::/32"
+    ]
+  },
+  {
+    "asn": 275333,
+    "organization": "OCTORLINK TELECOM LTDA",
+    "document": "64.076.694/0001-23",
+    "ip_blocks": [
+      "2804:9b5c::/32"
     ]
   },
   {
