@@ -72181,7 +72181,7 @@
   },
   {
     "asn": 271628,
-    "organization": "GIGANET FIBRA",
+    "organization": "REDNET LTDA",
     "document": "13.874.547/0001-68",
     "ip_blocks": [
       "2804:7e80::/32",
@@ -84000,6 +84000,22 @@
     "document": "64.076.694/0001-23",
     "ip_blocks": [
       "2804:9b5c::/32"
+    ]
+  },
+  {
+    "asn": 275334,
+    "organization": "Moderna Internet Ltda",
+    "document": "62.855.735/0001-54",
+    "ip_blocks": [
+      "2804:9b60::/32"
+    ]
+  },
+  {
+    "asn": 275335,
+    "organization": "fusao redes provedor de internet ltda",
+    "document": "44.941.330/0001-57",
+    "ip_blocks": [
+      "2804:9b64::/32"
     ]
   },
   {
