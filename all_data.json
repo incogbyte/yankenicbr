@@ -924,7 +924,6 @@
     "organization": "Universidade Federal de Santa Catarina",
     "document": "83.899.526/0001-82",
     "ip_blocks": [
-      "200.18.0.0/20",
       "200.19.96.0/20",
       "200.135.0.0/16",
       "2804:1f2e::/32"
@@ -5063,15 +5062,6 @@
       "177.8.16.0/20",
       "179.124.224.0/20",
       "138.94.8.0/22"
-    ]
-  },
-  {
-    "asn": 28361,
-    "organization": "RR conect",
-    "document": "11.717.679/0001-50",
-    "ip_blocks": [
-      "179.97.80.0/21",
-      "2804:7c34::/32"
     ]
   },
   {
@@ -10443,7 +10433,9 @@
     "ip_blocks": [
       "187.87.160.0/20",
       "2804:80::/32",
-      "191.241.80.0/21"
+      "191.241.84.0/22",
+      "191.241.82.0/23",
+      "191.241.80.0/24"
     ]
   },
   {
@@ -12023,14 +12015,6 @@
     "ip_blocks": [
       "201.77.148.0/22",
       "2804:6a14::/32"
-    ]
-  },
-  {
-    "asn": 61602,
-    "organization": "HLP Mobile and Worldwide Tracking Ltda",
-    "document": "30.966.443/0001-00",
-    "ip_blocks": [
-      "2804:7004::/32"
     ]
   },
   {
@@ -18154,8 +18138,7 @@
     "document": "08.824.192/0001-62",
     "ip_blocks": [
       "187.121.240.0/23",
-      "187.121.248.0/21",
-      "187.121.247.0/24"
+      "187.121.248.0/21"
     ]
   },
   {
@@ -19797,14 +19780,6 @@
     ]
   },
   {
-    "asn": 262957,
-    "organization": "8-Bit Informatica e Provedor LTDA",
-    "document": "13.313.023/0001-06",
-    "ip_blocks": [
-      "2804:e78::/32"
-    ]
-  },
-  {
     "asn": 262958,
     "organization": "JG CARRARO TELECOM LTDA",
     "document": "07.512.134/0001-30",
@@ -21359,7 +21334,7 @@
   },
   {
     "asn": 263256,
-    "organization": "PIX PROVEDOR DE INTERNET LTDA - ME",
+    "organization": "PROVEDOR CORPORATIVO LTDA",
     "document": "17.207.964/0001-08",
     "ip_blocks": [
       "198.58.8.0/22",
@@ -27577,15 +27552,6 @@
     ]
   },
   {
-    "asn": 264230,
-    "organization": "INTERSUL TELECOM COMUNICAÃÃES EIRELI ME",
-    "document": "20.871.897/0001-36",
-    "ip_blocks": [
-      "190.109.88.0/22",
-      "2804:2490::/32"
-    ]
-  },
-  {
     "asn": 264231,
     "organization": "SAGA FIBRA COMUNICACAO LTDA",
     "document": "05.411.974/0001-81",
@@ -27772,15 +27738,6 @@
       "170.245.68.0/22",
       "138.117.175.0/24",
       "186.196.16.0/21"
-    ]
-  },
-  {
-    "asn": 264256,
-    "organization": "SNOWLAND PARTICIPACOES E CONSULTORIA LTDA",
-    "document": "13.820.324/0001-18",
-    "ip_blocks": [
-      "200.5.9.0/24",
-      "2801:80:f70::/48"
     ]
   },
   {
@@ -35289,14 +35246,6 @@
     "ip_blocks": [
       "131.196.24.0/22",
       "2804:3f68::/32"
-    ]
-  },
-  {
-    "asn": 265892,
-    "organization": "Telbe Telecom Valinhos LTDA",
-    "document": "27.390.934/0001-33",
-    "ip_blocks": [
-      "2804:3f70::/32"
     ]
   },
   {
@@ -44685,15 +44634,6 @@
     ]
   },
   {
-    "asn": 267391,
-    "organization": "ALL KEYS COMERCIO DE EQUIPAMENTOS DE INFORMATICA L",
-    "document": "08.686.221/0001-77",
-    "ip_blocks": [
-      "45.235.4.0/22",
-      "2804:4cc8::/32"
-    ]
-  },
-  {
     "asn": 267392,
     "organization": "RIO GRANDE DO SUL PROCURADORIA GERAL DE JUSTICA",
     "document": "93.802.833/0001-57",
@@ -48401,14 +48341,6 @@
     "ip_blocks": [
       "45.169.128.0/22",
       "2804:5838::/32"
-    ]
-  },
-  {
-    "asn": 268115,
-    "organization": "R. A. NOGUEIRA COMERCIO DE EQUIPAMENTOS DE INFORMA",
-    "document": "08.094.551/0001-73",
-    "ip_blocks": [
-      "2804:583c::/32"
     ]
   },
   {
@@ -74228,7 +74160,8 @@
     "organization": "ZAX TELECOM E SOLUCOES LTDA",
     "document": "27.786.443/0001-06",
     "ip_blocks": [
-      "2804:8130::/32"
+      "2804:8130::/32",
+      "200.202.76.0/22"
     ]
   },
   {
@@ -75677,14 +75610,6 @@
     ]
   },
   {
-    "asn": 272673,
-    "organization": "CF TELECOMUNICACOES LTDA",
-    "document": "16.480.609/0001-45",
-    "ip_blocks": [
-      "2804:86e4::/32"
-    ]
-  },
-  {
     "asn": 272674,
     "organization": "JvsNet - Volpe Lima Ltda",
     "document": "08.058.367/0001-78",
@@ -75930,14 +75855,6 @@
     "document": "45.663.756/0001-59",
     "ip_blocks": [
       "2804:8780::/32"
-    ]
-  },
-  {
-    "asn": 272715,
-    "organization": "MGFF SERVIÃOS DE ACESSO A INTERNET LTDA",
-    "document": "33.564.593/0001-78",
-    "ip_blocks": [
-      "2804:8788::/32"
     ]
   },
   {
@@ -77276,8 +77193,8 @@
   },
   {
     "asn": 273421,
-    "organization": "MAZA Telecom",
-    "document": "15.070.526/0001-15",
+    "organization": "MAZA Global Carrier",
+    "document": "08.386.374/0001-07",
     "ip_blocks": [
       "2804:8e64::/32"
     ]
@@ -77905,14 +77822,6 @@
     "ip_blocks": [
       "2804:8f8c::/32",
       "201.49.184.0/23"
-    ]
-  },
-  {
-    "asn": 273498,
-    "organization": "CNX TELECOMUNICACOES LTDA",
-    "document": "45.948.777/0001-10",
-    "ip_blocks": [
-      "2804:8f90::/32"
     ]
   },
   {
@@ -79554,14 +79463,6 @@
     "ip_blocks": []
   },
   {
-    "asn": 273734,
-    "organization": "F. E. C. DE LIMA",
-    "document": "16.784.559/0001-90",
-    "ip_blocks": [
-      "2804:8b74::/32"
-    ]
-  },
-  {
     "asn": 273735,
     "organization": "ITANET TELECOM",
     "document": "17.484.865/0001-73",
@@ -79575,14 +79476,6 @@
     "document": "40.278.895/0001-45",
     "ip_blocks": [
       "2804:8b7c::/32"
-    ]
-  },
-  {
-    "asn": 273737,
-    "organization": "OlÃ¡ Telecom Fibra Ãptica Ltda",
-    "document": "40.030.312/0001-62",
-    "ip_blocks": [
-      "2804:8b80::/32"
     ]
   },
   {
@@ -79671,14 +79564,6 @@
     "ip_blocks": [
       "2804:8bb4::/32",
       "45.166.195.0/24"
-    ]
-  },
-  {
-    "asn": 273753,
-    "organization": "NEWFIBRA COM. E SERV. DE COMUNICACAO MULT. LTDA",
-    "document": "20.998.740/0001-76",
-    "ip_blocks": [
-      "2804:8bb8::/32"
     ]
   },
   {
@@ -82433,7 +82318,8 @@
     "organization": "ROMARIO DIAS DE CASTRO - ME",
     "document": "18.846.425/0001-81",
     "ip_blocks": [
-      "2804:9210::/32"
+      "2804:9210::/32",
+      "191.241.81.0/24"
     ]
   },
   {
@@ -83261,14 +83147,6 @@
     ]
   },
   {
-    "asn": 274793,
-    "organization": "PLANCK DATA CENTERS LTDA",
-    "document": "56.062.564/0001-03",
-    "ip_blocks": [
-      "2804:93ac::/32"
-    ]
-  },
-  {
     "asn": 274794,
     "organization": "Hiper Telecom",
     "document": "49.855.619/0001-77",
@@ -83701,7 +83579,8 @@
     "organization": "Ronaldo Cezar Faccio",
     "document": "23.703.896/0001-70",
     "ip_blocks": [
-      "2804:9a6c::/32"
+      "2804:9a6c::/32",
+      "187.121.247.0/24"
     ]
   },
   {
@@ -84016,6 +83895,70 @@
     "document": "44.941.330/0001-57",
     "ip_blocks": [
       "2804:9b64::/32"
+    ]
+  },
+  {
+    "asn": 275336,
+    "organization": "VARGINHA OLIVEIRA TEC E COMUNICACAO LTDA - ME",
+    "document": "22.121.502/0001-03",
+    "ip_blocks": [
+      "2804:9b68::/32"
+    ]
+  },
+  {
+    "asn": 275337,
+    "organization": "FLEXFIBRA TELECOM LTDA",
+    "document": "26.487.584/0001-65",
+    "ip_blocks": [
+      "2804:9b6c::/32"
+    ]
+  },
+  {
+    "asn": 275338,
+    "organization": "NUVEM GERMANI LTDA",
+    "document": "68.505.285/0001-56",
+    "ip_blocks": [
+      "2804:9b70::/32"
+    ]
+  },
+  {
+    "asn": 275339,
+    "organization": "HOST HUNTER SERVICOS DE TECNOLOGIA DO BRASIL LTDA",
+    "document": "46.539.579/0001-66",
+    "ip_blocks": [
+      "2804:9b74::/32"
+    ]
+  },
+  {
+    "asn": 275340,
+    "organization": "SOUSA LIMA COMUNICAÃAO LTDA",
+    "document": "38.226.754/0001-37",
+    "ip_blocks": [
+      "2804:9b78::/32"
+    ]
+  },
+  {
+    "asn": 275341,
+    "organization": "METALNODE LTDA",
+    "document": "68.644.515/0001-68",
+    "ip_blocks": [
+      "2804:9b7c::/32"
+    ]
+  },
+  {
+    "asn": 275342,
+    "organization": "I. M. REGATIERI NET LTDA",
+    "document": "51.934.873/0001-02",
+    "ip_blocks": [
+      "2804:9b80::/32"
+    ]
+  },
+  {
+    "asn": 275343,
+    "organization": "AIST BRAZIL SOFTWARE LIMITADA",
+    "document": "41.450.114/0001-10",
+    "ip_blocks": [
+      "2801:81:2b0::/48"
     ]
   },
   {
@@ -85506,7 +85449,8 @@
     "organization": "Universidade Federal de Santa Catarina",
     "document": "83.899.526/0001-82",
     "ip_blocks": [
-      "2804:1f80::/32"
+      "2804:1f80::/32",
+      "200.18.0.0/20"
     ]
   },
   {
