@@ -22927,7 +22927,7 @@
   },
   {
     "asn": 263467,
-    "organization": "INSPIRE TELECOM - EIRELI",
+    "organization": "MOVA CONEXOES EXPERT LTDA",
     "document": "30.779.007/0001-14",
     "ip_blocks": [
       "177.221.240.0/20",
@@ -29558,7 +29558,8 @@
     "ip_blocks": [
       "132.255.196.0/22",
       "2804:20c4::/32",
-      "170.231.32.0/22"
+      "170.231.32.0/22",
+      "179.63.152.0/22"
     ]
   },
   {
@@ -33319,7 +33320,7 @@
   },
   {
     "asn": 265256,
-    "organization": "Renovaflex Telecom",
+    "organization": "BEM FLEX",
     "document": "18.739.308/0001-19",
     "ip_blocks": [
       "168.0.156.0/22",
@@ -68554,7 +68555,7 @@
   },
   {
     "asn": 271175,
-    "organization": "ARACAGYNET LTDA",
+    "organization": "D RODRIGUES SIMAS LTDA",
     "document": "23.275.855/0001-20",
     "ip_blocks": [
       "179.51.176.0/22",
@@ -72041,15 +72042,6 @@
     ]
   },
   {
-    "asn": 271619,
-    "organization": "LORENSAT TELECOM LTDA",
-    "document": "29.388.943/0001-15",
-    "ip_blocks": [
-      "2804:7e5c::/32",
-      "179.63.152.0/22"
-    ]
-  },
-  {
     "asn": 271620,
     "organization": "Portonet Servicos de Telecomunicao Ltda",
     "document": "18.393.588/0001-56",
@@ -72490,7 +72482,8 @@
     "document": "28.941.826/0001-74",
     "ip_blocks": [
       "2804:7f40::/32",
-      "200.189.72.0/22"
+      "200.189.72.0/23",
+      "200.189.75.0/24"
     ]
   },
   {
@@ -73903,7 +73896,7 @@
   },
   {
     "asn": 272280,
-    "organization": "JAIR SIMOES DO NASCIMENTO TELECOM - ME",
+    "organization": "WAY SERVICOS INTEGRADOS LTDA",
     "document": "27.945.539/0001-70",
     "ip_blocks": [
       "2804:84c4::/32"
@@ -74311,7 +74304,8 @@
     "organization": "Ms Fibra Ltda",
     "document": "40.192.412/0001-95",
     "ip_blocks": [
-      "2804:8188::/32"
+      "2804:8188::/32",
+      "200.202.68.0/22"
     ]
   },
   {
@@ -83962,6 +83956,30 @@
     ]
   },
   {
+    "asn": 275344,
+    "organization": "VONARE TELECOMUNICAÃÃES LTDA",
+    "document": "08.177.603/0001-75",
+    "ip_blocks": [
+      "2804:9b84::/32"
+    ]
+  },
+  {
+    "asn": 275345,
+    "organization": "Izau Alves Limeira - ME",
+    "document": "08.537.455/0001-52",
+    "ip_blocks": [
+      "2804:9b88::/32"
+    ]
+  },
+  {
+    "asn": 275346,
+    "organization": "EDNA DE SOUZA NEVES LTDA",
+    "document": "16.783.485/0001-77",
+    "ip_blocks": [
+      "2804:9b8c::/32"
+    ]
+  },
+  {
     "asn": 275613,
     "organization": "QUEIROZ FREITAS COMERCIO E SERVIÃOS LTDA",
     "document": "17.756.907/0001-88",
@@ -84319,7 +84337,8 @@
     "organization": "CONNECT LINE SERVICOS DE PROVEDOR DE INT",
     "document": "20.371.998/0001-48",
     "ip_blocks": [
-      "2804:97f4::/32"
+      "2804:97f4::/32",
+      "200.189.74.0/24"
     ]
   },
   {
