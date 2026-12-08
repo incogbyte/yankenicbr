@@ -5065,6 +5065,15 @@
     ]
   },
   {
+    "asn": 28361,
+    "organization": "RR conect",
+    "document": "11.717.679/0001-50",
+    "ip_blocks": [
+      "179.97.80.0/21",
+      "2804:7c34::/32"
+    ]
+  },
+  {
     "asn": 28362,
     "organization": "GIGA MAIS FIBRA TELECOMUNICACOES S.A.",
     "document": "07.714.104/0001-07",
@@ -8241,8 +8250,8 @@
   },
   {
     "asn": 52797,
-    "organization": "ISH Tecnologia SA",
-    "document": "01.707.536/0001-04",
+    "organization": "CYBERSECURITY LTDA",
+    "document": "60.405.283/0001-83",
     "ip_blocks": [
       "177.39.232.0/21",
       "2804:b98::/32"
@@ -13353,7 +13362,7 @@
   },
   {
     "asn": 61776,
-    "organization": "Provedor de Acesso Ã  Internet Eireli",
+    "organization": "PROVEDOR DE ACESSO A INTERNET LTDA",
     "document": "36.223.283/0001-88",
     "ip_blocks": [
       "200.196.136.0/22",
@@ -73089,7 +73098,8 @@
     "organization": "EQUIPNET TELECOM",
     "document": "28.215.694/0001-01",
     "ip_blocks": [
-      "2804:8084::/32"
+      "2804:8084::/32",
+      "45.183.12.0/22"
     ]
   },
   {
@@ -73115,7 +73125,8 @@
     "organization": "CCS BRASIL SERVICOS EM TELECOMUNICACOES LTDA",
     "document": "28.838.950/0001-09",
     "ip_blocks": [
-      "2804:8094::/32"
+      "2804:8094::/32",
+      "200.202.80.0/22"
     ]
   },
   {
@@ -74078,7 +74089,8 @@
     "organization": "REDE MAIS FIBRA TELECOM LTDA",
     "document": "40.412.450/0001-06",
     "ip_blocks": [
-      "2804:8118::/32"
+      "2804:8118::/32",
+      "200.202.88.0/22"
     ]
   },
   {
@@ -74108,7 +74120,8 @@
     "organization": "START NET TELECOMUNICACOES LTDA",
     "document": "33.391.199/0001-85",
     "ip_blocks": [
-      "2804:811c::/32"
+      "2804:811c::/32",
+      "200.202.92.0/22"
     ]
   },
   {
