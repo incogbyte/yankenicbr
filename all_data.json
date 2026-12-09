@@ -60705,7 +60705,7 @@
   },
   {
     "asn": 269686,
-    "organization": "Marcos Duarte Tavares ME",
+    "organization": "Marcos Duarte Tavares LTDA",
     "document": "05.794.291/0001-50",
     "ip_blocks": [
       "45.191.212.0/22",
@@ -73967,7 +73967,8 @@
     "organization": "luiz guilherme cobra brandÃ£o eireli",
     "document": "37.864.231/0001-53",
     "ip_blocks": [
-      "2804:80d4::/32"
+      "2804:80d4::/32",
+      "200.202.72.0/22"
     ]
   },
   {
@@ -75862,6 +75863,14 @@
     "document": "45.663.756/0001-59",
     "ip_blocks": [
       "2804:8780::/32"
+    ]
+  },
+  {
+    "asn": 272715,
+    "organization": "MGFF SERVIÃOS DE ACESSO A INTERNET LTDA",
+    "document": "33.564.593/0001-78",
+    "ip_blocks": [
+      "2804:8788::/32"
     ]
   },
   {
