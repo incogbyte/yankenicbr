@@ -30073,7 +30073,7 @@
   },
   {
     "asn": 264577,
-    "organization": "REDE WINET TELECOM",
+    "organization": "SILVA TELECOM",
     "document": "13.442.575/0001-06",
     "ip_blocks": [
       "138.36.116.0/22",
@@ -57249,7 +57249,8 @@
     "ip_blocks": [
       "45.183.28.0/22",
       "2804:61d0::/32",
-      "45.239.140.0/22"
+      "45.239.140.0/22",
+      "189.8.124.0/22"
     ]
   },
   {
@@ -65003,15 +65004,6 @@
     "ip_blocks": [
       "177.74.192.0/22",
       "2804:7084::/32"
-    ]
-  },
-  {
-    "asn": 270733,
-    "organization": "netmax telecomunicacoes ltda",
-    "document": "07.844.076/0001-42",
-    "ip_blocks": [
-      "189.8.124.0/22",
-      "2804:708c::/32"
     ]
   },
   {
@@ -83999,6 +83991,22 @@
     "document": "16.783.485/0001-77",
     "ip_blocks": [
       "2804:9b8c::/32"
+    ]
+  },
+  {
+    "asn": 275347,
+    "organization": "VixDatacenter LTDA",
+    "document": "16.977.793/0001-33",
+    "ip_blocks": [
+      "2804:9b90::/32"
+    ]
+  },
+  {
+    "asn": 275348,
+    "organization": "NETCOMFIBRA PROVEDOR DE INTERNET LTDA",
+    "document": "21.183.230/0001-03",
+    "ip_blocks": [
+      "2804:9b94::/32"
     ]
   },
   {
