@@ -72980,7 +72980,8 @@
     "organization": "SIUSI N GARCES LOPES MOURA SERVICOS DE INFORMATICA",
     "document": "30.951.114/0001-88",
     "ip_blocks": [
-      "2804:8048::/32"
+      "2804:8048::/32",
+      "200.202.64.0/22"
     ]
   },
   {
@@ -84007,6 +84008,14 @@
     "document": "21.183.230/0001-03",
     "ip_blocks": [
       "2804:9b94::/32"
+    ]
+  },
+  {
+    "asn": 275349,
+    "organization": "WII FIBRA LTDA",
+    "document": "59.845.043/0001-10",
+    "ip_blocks": [
+      "2804:9b98::/32"
     ]
   },
   {
