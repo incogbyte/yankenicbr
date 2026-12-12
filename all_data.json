@@ -7146,8 +7146,10 @@
     "organization": "ULTRANET SCM - COMUNICACAO MULTIMIDIA LTDA",
     "document": "15.502.386/0001-07",
     "ip_blocks": [
-      "179.96.208.0/21",
-      "2804:d94::/32"
+      "2804:d94::/32",
+      "179.96.214.0/24",
+      "179.96.212.0/23",
+      "179.96.208.0/22"
     ]
   },
   {
@@ -51098,7 +51100,7 @@
   },
   {
     "asn": 268467,
-    "organization": "Voa Internet",
+    "organization": "RKR TELECOM PROVEDOR BANDA LARGA LTDA",
     "document": "24.350.276/0001-68",
     "ip_blocks": [
       "45.161.164.0/22",
@@ -74516,7 +74518,8 @@
     "organization": "SECRETARIA MUNICIPAL DA FAZENDA",
     "document": "46.392.130/0001-18",
     "ip_blocks": [
-      "2801:80:3ec0::/44"
+      "2801:80:3ec0::/44",
+      "200.219.142.0/24"
     ]
   },
   {
@@ -78041,7 +78044,8 @@
     "organization": "SMARSUL CONECT FREY LTDA",
     "document": "19.326.146/0001-50",
     "ip_blocks": [
-      "2804:8ff8::/32"
+      "2804:8ff8::/32",
+      "177.73.132.0/23"
     ]
   },
   {
@@ -79925,15 +79929,6 @@
     "document": "43.057.537/0001-09",
     "ip_blocks": [
       "2804:8c70::/32"
-    ]
-  },
-  {
-    "asn": 273803,
-    "organization": "Tiago Coinaski - Me",
-    "document": "08.152.321/0001-13",
-    "ip_blocks": [
-      "2804:8c74::/32",
-      "177.73.132.0/23"
     ]
   },
   {
@@ -83605,7 +83600,8 @@
     "organization": "SN TELECOM LTDA",
     "document": "53.261.804/0001-00",
     "ip_blocks": [
-      "2804:9a74::/32"
+      "2804:9a74::/32",
+      "179.96.215.0/24"
     ]
   },
   {
@@ -84016,6 +84012,14 @@
     "document": "59.845.043/0001-10",
     "ip_blocks": [
       "2804:9b98::/32"
+    ]
+  },
+  {
+    "asn": 275350,
+    "organization": "Armazem Mateus Ltda",
+    "document": "23.439.441/0001-90",
+    "ip_blocks": [
+      "2804:1f3d::/35"
     ]
   },
   {
