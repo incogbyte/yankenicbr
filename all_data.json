@@ -31933,7 +31933,8 @@
     "document": "17.357.075/0001-27",
     "ip_blocks": [
       "2804:31c4::/32",
-      "170.150.224.0/22"
+      "170.150.224.0/22",
+      "177.21.156.0/22"
     ]
   },
   {
@@ -58686,7 +58687,7 @@
   },
   {
     "asn": 269408,
-    "organization": "Edmilson de Lima AraÃºjo - me",
+    "organization": "VISNET EMPREENDIMENTOS LTDA",
     "document": "00.552.496/0001-06",
     "ip_blocks": [
       "45.185.84.0/22",
@@ -72943,15 +72944,6 @@
     ]
   },
   {
-    "asn": 271705,
-    "organization": "MEGA VIRTUA SERVICOS DE INTERNET LTDA",
-    "document": "35.588.277/0001-61",
-    "ip_blocks": [
-      "2804:7fb8::/32",
-      "177.21.156.0/22"
-    ]
-  },
-  {
     "asn": 271706,
     "organization": "MASTERLINK INTERNET LTDA",
     "document": "19.597.360/0001-40",
@@ -84203,6 +84195,30 @@
     "document": "55.232.427/0001-07",
     "ip_blocks": [
       "2804:9ba4::/32"
+    ]
+  },
+  {
+    "asn": 275354,
+    "organization": "ABA LINK LTDA",
+    "document": "29.605.329/0001-68",
+    "ip_blocks": [
+      "2804:9ba8::/32"
+    ]
+  },
+  {
+    "asn": 275355,
+    "organization": "Odair Cerqueira Santos LTDA",
+    "document": "58.802.192/0001-30",
+    "ip_blocks": [
+      "2804:9bac::/32"
+    ]
+  },
+  {
+    "asn": 275356,
+    "organization": "NOVATEC TELECOMUNICACOES LTDA.",
+    "document": "13.200.465/0001-38",
+    "ip_blocks": [
+      "2804:9bb0::/32"
     ]
   },
   {
