@@ -7435,9 +7435,9 @@
     "document": "15.502.386/0001-07",
     "ip_blocks": [
       "2804:d94::/32",
-      "179.96.214.0/24",
       "179.96.212.0/23",
-      "179.96.208.0/22"
+      "179.96.208.0/22",
+      "179.96.214.0/24"
     ]
   },
   {
@@ -18866,15 +18866,6 @@
     ]
   },
   {
-    "asn": 262778,
-    "organization": "IDSUL SERVICOS DE INTERNET LTDA",
-    "document": "08.396.176/0001-16",
-    "ip_blocks": [
-      "186.233.8.0/22",
-      "2804:17d4::/32"
-    ]
-  },
-  {
     "asn": 262779,
     "organization": "Rede Exitus Ltda",
     "document": "05.363.299/0001-62",
@@ -20343,6 +20334,15 @@
     "ip_blocks": [
       "186.219.208.0/21",
       "2804:9d4::/32"
+    ]
+  },
+  {
+    "asn": 262997,
+    "organization": "FAAr turboNet LTDA.",
+    "document": "07.867.438/0001-10",
+    "ip_blocks": [
+      "2804:9d8::/32",
+      "186.219.255.0/24"
     ]
   },
   {
@@ -22035,7 +22035,6 @@
     "document": "12.368.194/0001-61",
     "ip_blocks": [
       "2804:13f4::/32",
-      "191.7.4.0/23",
       "191.7.6.0/24"
     ]
   },
@@ -27663,6 +27662,15 @@
     ]
   },
   {
+    "asn": 264209,
+    "organization": "LINKFORT TELECOM LTDA ME",
+    "document": "11.709.943/0001-04",
+    "ip_blocks": [
+      "138.97.220.0/22",
+      "2804:2438::/32"
+    ]
+  },
+  {
     "asn": 264210,
     "organization": "W2I TELECOM E SERVICOS LTDA - ME",
     "document": "20.693.519/0001-00",
@@ -28011,6 +28019,15 @@
       "170.245.68.0/22",
       "138.117.175.0/24",
       "186.196.16.0/21"
+    ]
+  },
+  {
+    "asn": 264257,
+    "organization": "Livre WiFi Telecom",
+    "document": "21.345.303/0001-16",
+    "ip_blocks": [
+      "138.118.108.0/22",
+      "2804:2510::/32"
     ]
   },
   {
@@ -36780,8 +36797,9 @@
     "organization": "VANGUARDA TELECOMUNICAÃÃES LTDA ME",
     "document": "18.311.072/0001-15",
     "ip_blocks": [
-      "45.4.244.0/22",
-      "2804:3a04::/32"
+      "2804:3a04::/32",
+      "45.4.244.0/24",
+      "45.4.246.0/23"
     ]
   },
   {
@@ -48820,8 +48838,8 @@
   },
   {
     "asn": 268145,
-    "organization": "IPV7 SERVICOS DE TELECOMUNICACOES BRASIL LTDA",
-    "document": "29.956.660/0001-22",
+    "organization": "A22 - TELECOM PARTICIPACAO LTDA",
+    "document": "24.416.816/0001-69",
     "ip_blocks": [
       "45.170.16.0/22",
       "2804:58b4::/32"
@@ -60350,7 +60368,8 @@
     "document": "12.446.363/0001-34",
     "ip_blocks": [
       "45.189.212.0/22",
-      "2804:6738::/32"
+      "2804:6738::/32",
+      "186.233.8.0/22"
     ]
   },
   {
@@ -73167,6 +73186,15 @@
     ]
   },
   {
+    "asn": 271738,
+    "organization": "Jp Speedynet Servicos de Comunicacao LTDA",
+    "document": "37.721.498/0001-91",
+    "ip_blocks": [
+      "2804:803c::/32",
+      "45.65.216.0/22"
+    ]
+  },
+  {
     "asn": 271739,
     "organization": "H.A. DOS SANTOS SERVIÃO DE INTERNET",
     "document": "29.767.483/0001-36",
@@ -79705,7 +79733,8 @@
     "document": "27.570.339/0001-80",
     "ip_blocks": [
       "2804:8b9c::/32",
-      "191.7.2.0/23"
+      "191.7.2.0/23",
+      "191.7.4.0/23"
     ]
   },
   {
@@ -83859,7 +83888,8 @@
     "organization": "LOGFULL LTDA",
     "document": "21.920.650/0001-25",
     "ip_blocks": [
-      "2804:9b0c::/32"
+      "2804:9b0c::/32",
+      "45.4.245.0/24"
     ]
   },
   {
@@ -86157,7 +86187,7 @@
   },
   {
     "asn": 275850,
-    "organization": "Carvalho Almeida Tecnologia LTDA",
+    "organization": "G10 Telecom Ltda",
     "document": "13.791.927/0001-39",
     "ip_blocks": [
       "2804:9aa0::/32"
