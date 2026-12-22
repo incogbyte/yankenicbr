@@ -9823,7 +9823,10 @@
     "document": "08.885.393/0001-70",
     "ip_blocks": [
       "2804:31c::/32",
-      "179.97.48.0/20"
+      "179.97.53.0/24",
+      "179.97.54.0/23",
+      "179.97.48.0/22",
+      "179.97.56.0/21"
     ]
   },
   {
@@ -17128,7 +17131,8 @@
     "document": "60.838.566/0001-19",
     "ip_blocks": [
       "177.72.48.0/21",
-      "2804:5c8::/32"
+      "2804:5c8::/32",
+      "189.36.140.0/22"
     ]
   },
   {
@@ -44759,6 +44763,15 @@
     ]
   },
   {
+    "asn": 267375,
+    "organization": "CAJU TELECOM SOLUCOES LTDA",
+    "document": "58.504.165/0001-80",
+    "ip_blocks": [
+      "45.234.168.0/22",
+      "2804:4c84::/32"
+    ]
+  },
+  {
     "asn": 267377,
     "organization": "acesso net telecomunicacoes ltda-me",
     "document": "20.069.098/0001-40",
@@ -49738,8 +49751,9 @@
     "organization": "BAHIA WI-FI INTERNET LTDA",
     "document": "41.904.180/0001-13",
     "ip_blocks": [
-      "45.236.252.0/22",
-      "2804:4e4c::/32"
+      "2804:4e4c::/32",
+      "45.236.254.0/23",
+      "45.236.253.0/24"
     ]
   },
   {
@@ -61453,7 +61467,7 @@
   },
   {
     "asn": 270259,
-    "organization": "E MAIER CAMPOS ULTRANET LTDA",
+    "organization": "ULTRAMAIER LTDA",
     "document": "26.168.519/0001-77",
     "ip_blocks": [
       "200.107.220.0/22",
@@ -62545,7 +62559,7 @@
   },
   {
     "asn": 270394,
-    "organization": "AMAURI FARIAS SOUSA ME",
+    "organization": "VISION NET SERVICOS E TELECOMUNICACOES LTDA",
     "document": "05.633.812/0001-98",
     "ip_blocks": [
       "190.89.200.0/22",
@@ -64222,15 +64236,6 @@
     "ip_blocks": [
       "189.36.128.0/22",
       "2804:6e7c::/32"
-    ]
-  },
-  {
-    "asn": 270601,
-    "organization": "SMART TELECOM",
-    "document": "19.565.713/0001-20",
-    "ip_blocks": [
-      "189.36.140.0/22",
-      "2804:6e80::/32"
     ]
   },
   {
@@ -76885,7 +76890,8 @@
     "document": "12.671.173/0001-10",
     "ip_blocks": [
       "2804:8d50::/32",
-      "200.24.116.0/24"
+      "200.24.116.0/24",
+      "179.97.52.0/24"
     ]
   },
   {
@@ -83853,7 +83859,7 @@
   },
   {
     "asn": 275305,
-    "organization": "Umbutech InformÃ¡tica e ServiÃ§os LTDA",
+    "organization": "LTI FIBRA INTERNET E SERVIÃOS LTDA",
     "document": "59.795.787/0001-78",
     "ip_blocks": [
       "2804:9afc::/32"
@@ -84276,6 +84282,14 @@
     "document": "00.771.180/0001-05",
     "ip_blocks": [
       "2804:9bb8::/32"
+    ]
+  },
+  {
+    "asn": 275359,
+    "organization": "TOOQ TECHNOLOGY S/A",
+    "document": "38.002.314/0001-04",
+    "ip_blocks": [
+      "2804:9bbc::/32"
     ]
   },
   {
@@ -84779,7 +84793,8 @@
     "organization": "BAHIA WIRELESS TELECOM LTDA",
     "document": "52.480.556/0001-26",
     "ip_blocks": [
-      "2804:982c::/32"
+      "2804:982c::/32",
+      "45.236.252.0/24"
     ]
   },
   {
