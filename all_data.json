@@ -9988,6 +9988,15 @@
     ]
   },
   {
+    "asn": 52978,
+    "organization": "RG3.Net Comercio e Servicos Ltda.",
+    "document": "05.560.292/0001-30",
+    "ip_blocks": [
+      "177.39.200.0/22",
+      "2804:46c::/32"
+    ]
+  },
+  {
     "asn": 52979,
     "organization": "IACU NET",
     "document": "08.874.218/0001-87",
@@ -31273,6 +31282,15 @@
     ]
   },
   {
+    "asn": 264949,
+    "organization": "REAL LINK PROVEDOR DE INTERNET EIRELI",
+    "document": "15.153.485/0001-20",
+    "ip_blocks": [
+      "168.232.44.0/22",
+      "2804:3068::/32"
+    ]
+  },
+  {
     "asn": 264952,
     "organization": "GSG TELECOM SERVICOS LTDA - ME",
     "document": "22.270.604/0001-90",
@@ -37541,7 +37559,7 @@
   },
   {
     "asn": 266166,
-    "organization": "GLOBALNET SERVICOS E INFORMATICA LTDA-ME",
+    "organization": "GLOBAL FIBRA TELECOM LTDA",
     "document": "19.421.083/0001-10",
     "ip_blocks": [
       "72.44.20.0/22",
@@ -74413,7 +74431,8 @@
     "organization": "Ussenet Telecom",
     "document": "19.647.488/0001-71",
     "ip_blocks": [
-      "2804:8134::/32"
+      "2804:8134::/32",
+      "200.194.228.0/22"
     ]
   },
   {
