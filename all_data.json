@@ -4620,7 +4620,6 @@
     "ip_blocks": [
       "201.33.16.0/20",
       "2804:4c4::/32",
-      "189.84.24.0/21",
       "177.47.96.0/20",
       "177.47.120.0/21",
       "177.47.112.0/22",
@@ -12696,7 +12695,7 @@
   },
   {
     "asn": 61657,
-    "organization": "Jr Net Informatica Ltda - ME",
+    "organization": "Goias Net Telecom Ltda",
     "document": "11.106.227/0001-32",
     "ip_blocks": [
       "131.100.252.0/22",
@@ -17122,7 +17121,8 @@
       "177.72.24.0/22",
       "2804:6f4::/32",
       "179.124.196.0/22",
-      "45.234.63.0/24"
+      "45.234.63.0/24",
+      "189.84.24.0/21"
     ]
   },
   {
@@ -18338,7 +18338,7 @@
   },
   {
     "asn": 262702,
-    "organization": "Granadanet Servicos de Informatica S/C. Ltda.",
+    "organization": "Granadanet Telecom Ltda.",
     "document": "03.206.812/0001-86",
     "ip_blocks": [
       "187.103.80.0/20",
@@ -19300,8 +19300,8 @@
   },
   {
     "asn": 262837,
-    "organization": "Raptor Servicos de Telecomunicacoes LTDA",
-    "document": "94.960.358/0001-00",
+    "organization": "JOAO VITOR XAVIER",
+    "document": "29.182.199/0001-06",
     "ip_blocks": [
       "2804:2c8::/32",
       "186.251.208.0/22"
@@ -21634,7 +21634,7 @@
     "ip_blocks": [
       "198.58.8.0/22",
       "2804:17e0::/32",
-      "170.247.200.0/22"
+      "170.247.200.0/23"
     ]
   },
   {
@@ -22967,7 +22967,7 @@
   },
   {
     "asn": 263434,
-    "organization": "Akto Tecnologia - EIRELI - EPP",
+    "organization": "Akto Tecnologia LTDA",
     "document": "07.760.064/0001-30",
     "ip_blocks": [
       "2804:11b8::/32",
@@ -33983,8 +33983,8 @@
   },
   {
     "asn": 265300,
-    "organization": "Rede Regional Telecom",
-    "document": "21.864.406/0001-92",
+    "organization": "REDE REGIONAL TELECOM",
+    "document": "12.984.978/0001-14",
     "ip_blocks": [
       "168.121.68.0/22",
       "2804:2dbc::/32",
@@ -34615,8 +34615,8 @@
   },
   {
     "asn": 265384,
-    "organization": "G M R Telecom LTDA",
-    "document": "11.928.432/0001-83",
+    "organization": "D N C DE BRITO SERVIÃOS",
+    "document": "46.639.151/0001-95",
     "ip_blocks": [
       "170.254.240.0/22",
       "2804:3340::/32"
@@ -36345,7 +36345,8 @@
     "document": "22.075.004/0001-71",
     "ip_blocks": [
       "181.191.92.0/22",
-      "2804:4114::/32"
+      "2804:4114::/32",
+      "170.247.202.0/23"
     ]
   },
   {
@@ -78649,7 +78650,7 @@
   },
   {
     "asn": 273580,
-    "organization": "Go Fibra ServiÃ§o de TelecomunicaÃ§Ãµes LTDA",
+    "organization": "G2S FIBRA LTDA",
     "document": "35.365.375/0001-30",
     "ip_blocks": [
       "2804:8918::/32",
@@ -84309,6 +84310,30 @@
     "document": "38.002.314/0001-04",
     "ip_blocks": [
       "2804:9bbc::/32"
+    ]
+  },
+  {
+    "asn": 275360,
+    "organization": "RB TELECOM",
+    "document": "10.994.182/0001-17",
+    "ip_blocks": [
+      "2804:9bc0::/32"
+    ]
+  },
+  {
+    "asn": 275361,
+    "organization": "NETWORK FIBER TELECOMUNICACOES LTDA",
+    "document": "44.276.676/0001-88",
+    "ip_blocks": [
+      "2804:9bc4::/32"
+    ]
+  },
+  {
+    "asn": 275362,
+    "organization": "DUG DO BRASIL LTDA",
+    "document": "60.215.743/0001-00",
+    "ip_blocks": [
+      "2801:81:2c0::/48"
     ]
   },
   {
