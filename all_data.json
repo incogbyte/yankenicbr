@@ -83344,6 +83344,14 @@
     ]
   },
   {
+    "asn": 274789,
+    "organization": "LUSOTEC NET EIRELI",
+    "document": "28.275.019/0001-60",
+    "ip_blocks": [
+      "2804:939c::/32"
+    ]
+  },
+  {
     "asn": 274790,
     "organization": "LEGACY TELECOM LTDA",
     "document": "54.334.285/0001-26",
