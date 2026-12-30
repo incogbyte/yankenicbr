@@ -78991,14 +78991,6 @@
     ]
   },
   {
-    "asn": 273631,
-    "organization": "BORGESROCHA SERVICOS TREIN E COMERCIO EM INFO LTDA",
-    "document": "14.789.362/0001-18",
-    "ip_blocks": [
-      "2804:89dc::/32"
-    ]
-  },
-  {
     "asn": 273633,
     "organization": "BOX TELECOM",
     "document": "30.379.833/0001-76",
@@ -84350,6 +84342,46 @@
     "document": "62.504.332/0001-60",
     "ip_blocks": [
       "2804:9bc8::/32"
+    ]
+  },
+  {
+    "asn": 275364,
+    "organization": "FLAVIO RODRIGO BERNARDI",
+    "document": "11.424.339/0001-31",
+    "ip_blocks": [
+      "2804:9bcc::/32"
+    ]
+  },
+  {
+    "asn": 275365,
+    "organization": "ZENIFRA SERVICOS TECNOLOGIA LTDA",
+    "document": "61.191.529/0001-24",
+    "ip_blocks": [
+      "2804:9bd0::/32"
+    ]
+  },
+  {
+    "asn": 275366,
+    "organization": "NUMBER1 INTERNET LTDA",
+    "document": "53.988.253/0001-81",
+    "ip_blocks": [
+      "2804:9bd4::/32"
+    ]
+  },
+  {
+    "asn": 275367,
+    "organization": "MULTNET-TELECOM LTDA",
+    "document": "48.376.037/0001-45",
+    "ip_blocks": [
+      "2804:9bd8::/32"
+    ]
+  },
+  {
+    "asn": 275368,
+    "organization": "VEGAS.COM LTDA",
+    "document": "08.207.579/0001-70",
+    "ip_blocks": [
+      "2804:9bdc::/32"
     ]
   },
   {
