@@ -16433,15 +16433,6 @@
     ]
   },
   {
-    "asn": 262454,
-    "organization": "IPWAVE INTERNET LTDA",
-    "document": "05.429.590/0001-96",
-    "ip_blocks": [
-      "177.52.248.0/22",
-      "2804:26d0::/32"
-    ]
-  },
-  {
     "asn": 262455,
     "organization": "CAPGEMINI BRASIL S.A.",
     "document": "65.599.953/0001-63",
@@ -26373,7 +26364,8 @@
     "document": "12.041.618/0001-89",
     "ip_blocks": [
       "143.0.252.0/22",
-      "2804:2994::/32"
+      "2804:2994::/32",
+      "128.201.252.0/22"
     ]
   },
   {
@@ -35504,15 +35496,6 @@
     "ip_blocks": [
       "128.201.248.0/22",
       "2804:3f5c::/32"
-    ]
-  },
-  {
-    "asn": 265888,
-    "organization": "FIG TELECOMUNICAÃÃES EIRELI",
-    "document": "20.776.440/0001-42",
-    "ip_blocks": [
-      "128.201.252.0/22",
-      "2804:3f60::/32"
     ]
   },
   {
@@ -66111,6 +66094,15 @@
     ]
   },
   {
+    "asn": 270836,
+    "organization": "NGS NET COMUNICACOES MULTIMIDIA LTDA",
+    "document": "31.983.969/0001-53",
+    "ip_blocks": [
+      "189.14.112.0/22",
+      "2804:7228::/32"
+    ]
+  },
+  {
     "asn": 270837,
     "organization": "Imartech Fibra",
     "document": "13.433.151/0001-85",
@@ -84017,7 +84009,8 @@
     "organization": "Flynet TelecomunicaÃ§Ãµes Ltda",
     "document": "07.827.733/0001-43",
     "ip_blocks": [
-      "2804:9b3c::/32"
+      "2804:9b3c::/32",
+      "177.52.248.0/22"
     ]
   },
   {
@@ -84346,7 +84339,7 @@
   },
   {
     "asn": 275364,
-    "organization": "FLAVIO RODRIGO BERNARDI",
+    "organization": "INOVACOM TECNOLOGIA LTDA",
     "document": "11.424.339/0001-31",
     "ip_blocks": [
       "2804:9bcc::/32"
@@ -84382,6 +84375,14 @@
     "document": "08.207.579/0001-70",
     "ip_blocks": [
       "2804:9bdc::/32"
+    ]
+  },
+  {
+    "asn": 275369,
+    "organization": "CONECT FIBRA JPA",
+    "document": "61.970.460/0001-37",
+    "ip_blocks": [
+      "2804:9be0::/32"
     ]
   },
   {
